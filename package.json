@@ -190,7 +190,7 @@
     "@vscode/vsce": "^4.1.1",
     "chai": "^4.5.0",
     "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
